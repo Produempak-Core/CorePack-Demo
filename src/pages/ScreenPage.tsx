@@ -101,7 +101,7 @@ export default function ScreenPage() {
           <h1 className="font-headline text-headline-md">No se pudo abrir la pantalla</h1>
           <p className="mt-2 font-body text-body-md">{error}</p>
           <Link to="/" className="mt-4 inline-block text-brand-orange">
-            Volver al mapa
+            Volver al inicio
           </Link>
         </main>
       ) : (

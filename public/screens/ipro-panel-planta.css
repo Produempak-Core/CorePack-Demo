@@ -1,0 +1,8 @@
+
+    body { margin: 0; font-family: Inter, Segoe UI, sans-serif; background: #f8fafc; color: #0f172a; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-family: Montserrat, sans-serif; color: #163f7a; }
+    a { display: inline-flex; min-height: 44px; align-items: center; padding: 0 16px; border-radius: 999px; text-decoration: none; margin: 8px 8px 0 0; }
+    .primary { background: #ad2b07; color: #fff; }
+    .secondary { border: 1px solid #163f7a; color: #163f7a; }
+  

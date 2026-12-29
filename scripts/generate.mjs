@@ -4,7 +4,16 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const workspace = path.resolve(root, "..");
-const stitchRoot = path.join(workspace, "stitch_corepack_produempak_digital_ecosystem");
+function resolveStitchRoot() {
+  const parent = path.join(workspace, "stitch_corepack_produempak_digital_ecosystem");
+  const nested = path.join(parent, "stitch_corepack_produempak_digital_ecosystem");
+  if (fs.existsSync(path.join(nested, "manufactura_inicio_corepack", "code.html"))) {
+    return nested;
+  }
+  return parent;
+}
+
+const stitchRoot = resolveStitchRoot();
 const legacyScreens = path.join(root, "legacy", "src", "screens");
 const mapPath = path.join(root, "legacy", "scripts", "screen-map.csv");
 const mockDir = path.join(root, "src", "data", "mock");
@@ -198,6 +207,12 @@ function copyScreenImages(row) {
       copyIfExists(path.join(stitchImages, file), path.join(destDir, file));
     }
   }
+  const legacyImages = path.join(legacyScreens, row.route, "images");
+  if (fs.existsSync(legacyImages)) {
+    for (const file of fs.readdirSync(legacyImages)) {
+      copyIfExists(path.join(legacyImages, file), path.join(destDir, file));
+    }
+  }
   const fallbacks = FALLBACK_IMAGES[row.route] || {};
   for (const [file, brand] of Object.entries(fallbacks)) {
     const dest = path.join(destDir, file);
@@ -284,7 +299,7 @@ function main() {
   const catalog = {
     product: "CorePack",
     company: "Produempak S.A.S.",
-    version: "2.0.0",
+    version: "2.1.0",
     roles: Object.entries(ROLE_LABELS).map(([id, label]) => ({
       id,
       label,

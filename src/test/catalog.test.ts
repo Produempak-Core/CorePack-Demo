@@ -7,6 +7,10 @@ describe("catalogo mock", () => {
     expect(getScreen("home-institucional")?.title).toBe("Inicio institucional");
     expect(getScreen("login-corepack")?.role).toBe("acceso");
     expect(getScreen("gerente-dashboard")).toBeDefined();
+    expect(getScreen("maquila-inicio")?.title).toBe("Centro de analisis de manufactura");
+    expect(getScreen("ipro-panel-planta")).toBeDefined();
+    expect(getScreen("ipro-ejecucion-operario")).toBeDefined();
+    expect(getScreen("ipro-lineas-estaciones")).toBeDefined();
   });
 
   it("expone el usuario de demostracion", () => {

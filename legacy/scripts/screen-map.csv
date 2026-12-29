@@ -25,19 +25,19 @@ gerente_aprobaciones_corepack,gerente-aprobaciones,GerenteAprobaciones.html,gere
 gerente_detalle_de_aprobaci_n_corepack,gerente-aprobacion-detalle,GerenteAprobacionDetalle.html,gerencia,Detalle de aprobacion,page
 gerente_reportes_corepack,gerente-reportes,GerenteReportes.html,gerencia,Reportes,page
 gerente_mi_informaci_n_corepack,gerente-mi-informacion,GerenteMiInformacion.html,gerencia,Mi informacion,page
-manufactura_inicio_corepack,maquila-inicio,MaquilaInicio.html,manufactura,Inicio de manufactura,page
-manufactura_proceso_y_seguimiento_corepack,maquila-manufactura,MaquilaManufactura.html,manufactura,Proceso y seguimiento,page
-manufactura_mis_rdenes_corepack,maquila-ordenes,MaquilaOrdenes.html,manufactura,Mis ordenes,page
-manufactura_detalle_de_orden_corepack,maquila-orden-detalle,MaquilaOrdenDetalle.html,manufactura,Detalle de orden,page
-manufactura_estaciones_de_trabajo_corepack,maquila-estaciones,MaquilaEstaciones.html,manufactura,Estaciones de trabajo,page
-manufactura_ejecuci_n_de_estaci_n_corepack,maquila-estacion-ejecucion,MaquilaEstacionEjecucion.html,manufactura,Ejecucion de estacion,page
-manufactura_novedades_corepack,maquila-novedades,MaquilaNovedades.html,manufactura,Novedades de manufactura,page
-manufactura_tiempos_y_actividades_corepack,maquila-tiempos,MaquilaTiempos.html,manufactura,Tiempos y actividades,page
-manufactura_registro_de_tiempos_tablet_corepack,maquila-tiempos-tablet,MaquilaTiemposTablet.html,manufactura,Registro de tiempos en tablet,page
-manufactura_expedientes_por_empresa_corepack,maquila-expediente,MaquilaExpediente.html,manufactura,Expedientes por empresa,page
-manufactura_evaluaci_n_y_rendimiento_corepack,maquila-indicadores,MaquilaIndicadores.html,manufactura,Evaluacion y rendimiento,page
-manufactura_procesos_y_formatos_corepack,maquila-configuracion,MaquilaConfiguracion.html,manufactura,Procesos y formatos,page
-manufactura_ingreso_y_validaci_n_de_inventario_corepack,maquila-inventario-ingreso,MaquilaInventarioIngreso.html,manufactura,Ingreso y validacion de inventario,page
+manufactura_inicio_corepack,maquila-inicio,MaquilaInicio.html,manufactura,Centro de analisis de manufactura,page
+manufactura_proceso_y_seguimiento_corepack,maquila-manufactura,MaquilaManufactura.html,manufactura,Analitica de calidad defectos y muestreos,page
+manufactura_mis_rdenes_corepack,maquila-ordenes,MaquilaOrdenes.html,manufactura,Historial de ordenes ejecutadas,page
+manufactura_detalle_de_orden_corepack,maquila-orden-detalle,MaquilaOrdenDetalle.html,manufactura,Detalle de orden importada,page
+manufactura_estaciones_de_trabajo_corepack,maquila-estaciones,MaquilaEstaciones.html,manufactura,Analitica por estacion y mesa,page
+manufactura_ejecuci_n_de_estaci_n_corepack,maquila-estacion-ejecucion,MaquilaEstacionEjecucion.html,manufactura,Trazabilidad de eventos iPro,page
+manufactura_novedades_corepack,maquila-novedades,MaquilaNovedades.html,manufactura,Incidencias y mermas importadas,page
+manufactura_tiempos_y_actividades_corepack,maquila-tiempos,MaquilaTiempos.html,manufactura,Analitica de tiempos y lineas,page
+manufactura_registro_de_tiempos_tablet_corepack,maquila-tiempos-tablet,MaquilaTiemposTablet.html,manufactura,Captura de tiempos en iPro,page
+manufactura_expedientes_por_empresa_corepack,maquila-expediente,MaquilaExpediente.html,manufactura,Importador de expedientes iPro,page
+manufactura_evaluaci_n_y_rendimiento_corepack,maquila-indicadores,MaquilaIndicadores.html,manufactura,Analitica de manufactura,page
+manufactura_procesos_y_formatos_corepack,maquila-configuracion,MaquilaConfiguracion.html,manufactura,Esquemas de intercambio e integracion API,page
+manufactura_ingreso_y_validaci_n_de_inventario_corepack,maquila-inventario-ingreso,MaquilaInventarioIngreso.html,manufactura,Analisis de inventario consumos y cajas finales,page
 n_mina_dashboard_corepack,nomina-dashboard,NominaDashboard.html,nomina,Dashboard de nomina,page
 n_mina_consultar_novedades_corepack,nomina-novedades,NominaNovedades.html,nomina,Consultar novedades,page
 n_mina_registrar_mi_novedad_corepack,nomina-registrar-novedad,NominaRegistrarNovedad.html,nomina,Registrar mi novedad,page
@@ -104,3 +104,6 @@ visitantes_salida_p_blica_corepack,visitantes-salida,VisitantesSalida.html,visit
 visitantes_ingreso_tablet_corepack,visitantes-ingreso-tablet,VisitantesIngresoTablet.html,visitantes,Ingreso en tablet,page
 visitantes_formulario_sst_tablet_corepack,visitantes-ingreso-sst-tablet,VisitantesIngresoSstTablet.html,visitantes,Declaracion SST en tablet,page
 visitantes_salida_tablet_corepack,visitantes-salida-tablet,VisitantesSalidaTablet.html,visitantes,Salida en tablet,page
+,ipro-panel-planta,IproPanelPlanta.html,manufactura,Panel de planta iPro,stub
+,ipro-ejecucion-operario,IproEjecucionOperario.html,manufactura,Ejecucion de operario iPro,stub
+,ipro-lineas-estaciones,IproLineasEstaciones.html,manufactura,Lineas y estaciones iPro,stub

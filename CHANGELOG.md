@@ -4,6 +4,19 @@ Todos los cambios relevantes de este producto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es/1.1.0/) y el versionado [Semantic Versioning](https://semver.org/lang/es/).
 
+## [2.1.0] - 2026-12-29
+
+### Added
+
+- Pantallas actualizadas de gerencia, manufactura, contratacion y postulacion publica.
+- Tres rutas de continuidad para enlaces iPro que no tenian carpeta de origen.
+
+### Changed
+
+- Manufactura deja de ejecutar planta y pasa a analizar expedientes importados desde iPro.
+- La ruta raiz abre el sitio institucional. El mapa de la demo queda en el boton flotante y en `/mapa`.
+- Gerencia consulta la analitica de maquilas a partir de los datos importados.
+
 ## [2.0.0] - 2026-12-28
 
 ### Added

@@ -13,11 +13,11 @@ Cada pantalla de Stitch ya declara enlaces relativos del tipo `../ruta/Archivo.h
 
 ## Recorrido
 
-1. `index.html` presenta roles y el catalogo completo.
+1. La ruta raiz abre el sitio institucional.
 2. El sitio institucional navega entre inicio, nosotros, lineas, casos, blog y acceso.
 3. Login ofrece acceso rapido a cada portal.
 4. Cada portal usa su menu lateral o su flujo propio.
-5. El boton `Mapa` permite saltar a otra pantalla del mismo rol o buscar en todo el catalogo.
+5. El boton flotante `Mapa` permite saltar a otra pantalla o buscar en todo el catalogo. El mapa completo permanece en `/mapa`.
 
 ## Flujos de acceso
 

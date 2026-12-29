@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import PrototypeNav from "../components/PrototypeNav";
 import { catalog, searchScreens, screensByRole } from "../data/catalog";
 
 export default function HomePage() {
@@ -177,6 +178,7 @@ export default function HomePage() {
           </div>
         </section>
       </main>
+      <PrototypeNav currentRoute="mapa" />
     </div>
   );
 }

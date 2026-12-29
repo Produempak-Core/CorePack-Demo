@@ -38,8 +38,11 @@ export default function PrototypeNav({ currentRoute }: PrototypeNavProps) {
               className="min-h-10 w-full rounded-full border border-light-outline-variant px-3 font-body text-body-sm"
             />
           </label>
-          <Link to="/" className="mb-2 block font-label text-label-sm text-brand-orange">
-            Volver al mapa principal
+          <Link to="/mapa" className="mb-2 block font-label text-label-sm text-brand-orange">
+            Abrir mapa completo
+          </Link>
+          <Link to="/home-institucional" className="mb-2 block font-label text-label-sm text-brand-navy">
+            Ir al sitio institucional
           </Link>
           <ul className="max-h-64 overflow-auto">
             {results.map((screen) => (

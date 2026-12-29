@@ -6,7 +6,8 @@ import ScreenPage from "../pages/ScreenPage";
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<HomePage />} />
+      <Route path="/" element={<Navigate to="/home-institucional" replace />} />
+      <Route path="/mapa" element={<HomePage />} />
       <Route path="/index.html" element={<Navigate to="/" replace />} />
       <Route path="/:route" element={<ScreenPage />} />
       <Route path="*" element={<NotFoundPage />} />

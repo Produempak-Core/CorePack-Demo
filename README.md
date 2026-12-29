@@ -1,7 +1,7 @@
 # CorePack
 
 ![Estado](https://img.shields.io/badge/estado-aplicacion_react-163F7A)
-![Pantallas](https://img.shields.io/badge/pantallas-107-F15B36)
+![Pantallas](https://img.shields.io/badge/pantallas-110-F15B36)
 ![Stack](https://img.shields.io/badge/stack-React_Vite_TypeScript-0F172A)
 ![Gobierno](https://img.shields.io/badge/gobierno-VEXARQ-0F5C4C)
 ![Idioma](https://img.shields.io/badge/idioma-espanol-475569)
@@ -10,7 +10,7 @@ Aplicacion React de CorePack para Produempak S.A.S. Publica el sitio institucion
 
 ## Archivo principal
 
-Ejecute la aplicacion y abra la ruta raiz. El mapa principal permite buscar pantallas, filtrar por rol y entrar a cada portal.
+Ejecute la aplicacion y abra la ruta raiz. El sitio institucional es el punto de entrada. El boton flotante `Mapa` permite buscar pantallas y abrir cada portal.
 
 ```powershell
 npm install
@@ -78,9 +78,9 @@ La salida de `npm run build` queda en `dist/`.
 
 ## Navegacion
 
-1. Abra el mapa principal.
-2. Entre a un portal o busque una pantalla.
-3. Use el menu de la propia pantalla o el boton `Mapa`.
+1. Abra la ruta raiz. Se muestra el sitio institucional.
+2. Navegue el sitio publico o entre a CorePack desde el acceso.
+3. Use el menu de cada portal o el boton flotante `Mapa` para saltar a una seccion.
 4. El formulario de acceso dirige al tablero de gerencia.
 5. Recuperar contrasena continua hacia restablecer contrasena.
 

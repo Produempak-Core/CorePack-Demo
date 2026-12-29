@@ -12,7 +12,7 @@ export default function NotFoundPage() {
         to="/"
         className="mt-6 inline-flex min-h-12 w-fit items-center rounded-full bg-brand-navy px-5 font-label text-label-md text-white"
       >
-        Volver al mapa
+        Volver al inicio
       </Link>
     </main>
   );

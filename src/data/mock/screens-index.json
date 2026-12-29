@@ -183,91 +183,91 @@
   },
   {
     "route": "maquila-inicio",
-    "title": "Inicio de manufactura",
+    "title": "Centro de analisis de manufactura",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-manufactura",
-    "title": "Proceso y seguimiento",
+    "title": "Analitica de calidad defectos y muestreos",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-ordenes",
-    "title": "Mis ordenes",
+    "title": "Historial de ordenes ejecutadas",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-orden-detalle",
-    "title": "Detalle de orden",
+    "title": "Detalle de orden importada",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-estaciones",
-    "title": "Estaciones de trabajo",
+    "title": "Analitica por estacion y mesa",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-estacion-ejecucion",
-    "title": "Ejecucion de estacion",
+    "title": "Trazabilidad de eventos iPro",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-novedades",
-    "title": "Novedades de manufactura",
+    "title": "Incidencias y mermas importadas",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-tiempos",
-    "title": "Tiempos y actividades",
+    "title": "Analitica de tiempos y lineas",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-tiempos-tablet",
-    "title": "Registro de tiempos en tablet",
+    "title": "Captura de tiempos en iPro",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-expediente",
-    "title": "Expedientes por empresa",
+    "title": "Importador de expedientes iPro",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-indicadores",
-    "title": "Evaluacion y rendimiento",
+    "title": "Analitica de manufactura",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-configuracion",
-    "title": "Procesos y formatos",
+    "title": "Esquemas de intercambio e integracion API",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
   },
   {
     "route": "maquila-inventario-ingreso",
-    "title": "Ingreso y validacion de inventario",
+    "title": "Analisis de inventario consumos y cajas finales",
     "role": "manufactura",
     "roleLabel": "Manufactura",
     "kind": "page"
@@ -733,6 +733,27 @@
     "role": "visitantes",
     "roleLabel": "Visitantes",
     "kind": "page"
+  },
+  {
+    "route": "ipro-panel-planta",
+    "title": "Panel de planta iPro",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "stub"
+  },
+  {
+    "route": "ipro-ejecucion-operario",
+    "title": "Ejecucion de operario iPro",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "stub"
+  },
+  {
+    "route": "ipro-lineas-estaciones",
+    "title": "Lineas y estaciones iPro",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "stub"
   },
   {
     "route": "contratacion-vinculacion",
