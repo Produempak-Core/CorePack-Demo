@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CorePack · Prototipo navegable · Produempak S.A.S.</title>
+  <meta name="description" content="Prototipo navegable de CorePack con las pantallas de Google Stitch para Produempak S.A.S.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/app/css/main.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <strong>COREPACK</strong>
+        <span>Produempak S.A.S.</span>
+      </div>
+      <nav aria-label="Accesos principales">
+        <a href="src/screens/home-institucional/HomeInstitucional.html">Sitio institucional</a>
+        <a href="src/screens/login-corepack/LoginCorepack.html">Acceso CorePack</a>
+        <a href="docs/README.md">Documentacion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="wrap">
+    <section class="hero">
+      <h1>Prototipo navegable de CorePack</h1>
+      <p>
+        Este archivo es el punto de entrada. Desde aqui se recorre el sitio institucional,
+        el acceso y cada portal interno con las 105 pantallas exportadas desde Google Stitch.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="src/screens/home-institucional/HomeInstitucional.html">Abrir sitio institucional</a>
+        <a class="btn btn-secondary" href="src/screens/login-corepack/LoginCorepack.html">Entrar a CorePack</a>
+      </div>
+    </section>
+
+    <section class="roles" aria-labelledby="roles-title">
+      <h2 id="roles-title">Portales por tipo de usuario</h2>
+      <div id="role-grid" class="role-grid"></div>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Catalogo completo de pantallas</h2>
+      <div class="toolbar">
+        <label class="skip" for="screen-search">Buscar pantalla</label>
+        <input id="screen-search" type="search" placeholder="Buscar por nombre, rol o archivo">
+        <label class="skip" for="role-filter">Filtrar por rol</label>
+        <select id="role-filter">
+          <option value="">Todos los roles</option>
+        </select>
+      </div>
+      <p id="screen-count" class="meta" aria-live="polite"></p>
+      <div id="screen-grid" class="screen-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Prototipo estatico de navegacion. Las pantallas conservan el diseno de Stitch y enlazan entre si.
+      Consulte README.md para abrir el proyecto y CHANGELOG.md para el historial.
+    </div>
+  </footer>
+
+  <script src="src/shared/catalog.js"></script>
+  <script src="src/app/js/main.js"></script>
+</body>
+</html>

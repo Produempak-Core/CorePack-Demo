@@ -1,0 +1,9 @@
+{
+  "demoUser": "c.mendoza@produempak.com",
+  "defaultLanding": "gerente-dashboard",
+  "recoverFlow": [
+    "recuperar-contrasena",
+    "restablecer-contrasena",
+    "login-corepack"
+  ]
+}

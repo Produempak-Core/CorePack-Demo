@@ -1,0 +1,751 @@
+[
+  {
+    "route": "home-institucional",
+    "title": "Inicio institucional",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "nosotros-produempak",
+    "title": "Nosotros",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "blog-produempak",
+    "title": "Blog industrial",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "casos-exito",
+    "title": "Casos de exito",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "cintas-stretch-film",
+    "title": "Cintas adhesivas y stretch film",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "equipos-codificacion",
+    "title": "Equipos de codificacion",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "manufactura-empaque",
+    "title": "Manufactura de empaque",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-postulacion-publica",
+    "title": "Postulacion publica",
+    "role": "publico",
+    "roleLabel": "Sitio publico",
+    "kind": "page"
+  },
+  {
+    "route": "login-corepack",
+    "title": "Iniciar sesion",
+    "role": "acceso",
+    "roleLabel": "Acceso",
+    "kind": "page"
+  },
+  {
+    "route": "recuperar-contrasena",
+    "title": "Recuperar contrasena",
+    "role": "acceso",
+    "roleLabel": "Acceso",
+    "kind": "page"
+  },
+  {
+    "route": "restablecer-contrasena",
+    "title": "Restablecer contrasena",
+    "role": "acceso",
+    "roleLabel": "Acceso",
+    "kind": "page"
+  },
+  {
+    "route": "dashboard-gerencial",
+    "title": "Dashboard gerencial",
+    "role": "direccion",
+    "roleLabel": "Direccion",
+    "kind": "page"
+  },
+  {
+    "route": "produccion-maquila",
+    "title": "Produccion y maquila",
+    "role": "direccion",
+    "roleLabel": "Direccion",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-dashboard",
+    "title": "Observabilidad global",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-inventario",
+    "title": "Inventario",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-inventario-detalle",
+    "title": "Detalle de material",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-produccion",
+    "title": "Analitica de maquilas",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-planes",
+    "title": "Planes de trabajo",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-plan-detalle",
+    "title": "Detalle de plan de trabajo",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-problemas",
+    "title": "Problemas y mejora",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-estandares",
+    "title": "Estandares corporativos",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-cumplimiento",
+    "title": "Cumplimiento y metas",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-aprobaciones",
+    "title": "Aprobaciones",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-aprobacion-detalle",
+    "title": "Detalle de aprobacion",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-reportes",
+    "title": "Reportes",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "gerente-mi-informacion",
+    "title": "Mi informacion",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-inicio",
+    "title": "Inicio de manufactura",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-manufactura",
+    "title": "Proceso y seguimiento",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-ordenes",
+    "title": "Mis ordenes",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-orden-detalle",
+    "title": "Detalle de orden",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-estaciones",
+    "title": "Estaciones de trabajo",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-estacion-ejecucion",
+    "title": "Ejecucion de estacion",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-novedades",
+    "title": "Novedades de manufactura",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-tiempos",
+    "title": "Tiempos y actividades",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-tiempos-tablet",
+    "title": "Registro de tiempos en tablet",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-expediente",
+    "title": "Expedientes por empresa",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-indicadores",
+    "title": "Evaluacion y rendimiento",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-configuracion",
+    "title": "Procesos y formatos",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "maquila-inventario-ingreso",
+    "title": "Ingreso y validacion de inventario",
+    "role": "manufactura",
+    "roleLabel": "Manufactura",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-dashboard",
+    "title": "Dashboard de nomina",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-novedades",
+    "title": "Consultar novedades",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-registrar-novedad",
+    "title": "Registrar mi novedad",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-usuarios",
+    "title": "Gestion de usuarios",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-usuario-detalle",
+    "title": "Detalle de usuario",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-centros",
+    "title": "Centros de operacion",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-marcaciones",
+    "title": "Gestionar marcaciones",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-marcaciones-cargar",
+    "title": "Cargar marcaciones",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-marcaciones-consultar",
+    "title": "Consultar marcaciones",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-programacion-gestionar",
+    "title": "Gestionar programacion",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-programacion",
+    "title": "Programacion de centros",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-programacion-cargar",
+    "title": "Cargar programacion",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-programacion-detalle",
+    "title": "Detalle de programacion",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-turnos",
+    "title": "Gestion de turnos",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-analitica",
+    "title": "Analitica de horas",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-consulta",
+    "title": "Consulta detallada",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "nomina-reportes",
+    "title": "Centro de reportes",
+    "role": "nomina",
+    "roleLabel": "Nomina",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-inicio",
+    "title": "Inicio de contratacion",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-convocatorias",
+    "title": "Convocatorias",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-candidatos",
+    "title": "Candidatos",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-candidato-detalle",
+    "title": "Perfil del candidato",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-cargos",
+    "title": "Cargos y perfiles",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-programas",
+    "title": "Programas de contratacion",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-colaboradores",
+    "title": "Colaboradores",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-novedades",
+    "title": "Novedades de contratacion",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-retiros",
+    "title": "Retiros",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-retiro-registro",
+    "title": "Registrar retiro o reingreso",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-comunicaciones",
+    "title": "Comunicaciones",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-reportes",
+    "title": "Reportes de contratacion",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "page"
+  },
+  {
+    "route": "novedades-inicio",
+    "title": "Inicio de novedades",
+    "role": "novedades",
+    "roleLabel": "Novedades",
+    "kind": "page"
+  },
+  {
+    "route": "novedades-mis-novedades",
+    "title": "Mis novedades",
+    "role": "novedades",
+    "roleLabel": "Novedades",
+    "kind": "page"
+  },
+  {
+    "route": "novedades-registrar",
+    "title": "Registrar novedad",
+    "role": "novedades",
+    "roleLabel": "Novedades",
+    "kind": "page"
+  },
+  {
+    "route": "novedades-detalle",
+    "title": "Detalle de novedad",
+    "role": "novedades",
+    "roleLabel": "Novedades",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-inicio",
+    "title": "Inicio de recepcion",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-en-planta",
+    "title": "Visitantes en planta",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-historial",
+    "title": "Historial de visitas",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-detalle",
+    "title": "Detalle del visitante",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-registrar",
+    "title": "Registrar visitante",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-estadisticas",
+    "title": "Estadisticas",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-importar-exportar",
+    "title": "Importar y exportar",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-mis-novedades",
+    "title": "Mis novedades",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-registrar-novedad",
+    "title": "Registrar novedad",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "recepcion-novedad-detalle",
+    "title": "Detalle de novedad",
+    "role": "recepcion",
+    "roleLabel": "Recepcion",
+    "kind": "page"
+  },
+  {
+    "route": "sst-dashboard",
+    "title": "Inicio SST",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-sistemas",
+    "title": "Sistemas de gestion",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-sistema-sgsst",
+    "title": "SG-SST",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-sistema-sga",
+    "title": "SGA",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-sistema-pesv",
+    "title": "PESV",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-citas-medicas",
+    "title": "Citas medicas ocupacionales",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-indicadores",
+    "title": "Indicadores",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-indicador-detalle",
+    "title": "Ficha tecnica del indicador",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-consolidacion",
+    "title": "Consolidacion y calculo",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-analisis",
+    "title": "Analisis de resultados",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-informes",
+    "title": "Informes y socializacion",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-planes",
+    "title": "Planes de accion",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-planes-nuevo",
+    "title": "Nuevo plan de accion",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-seguimiento",
+    "title": "Seguimiento y eficacia",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-documentos",
+    "title": "Documentos y evidencias",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-mi-informacion",
+    "title": "Mi informacion",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "sst-registrar-novedad",
+    "title": "Registrar mi novedad",
+    "role": "sst",
+    "roleLabel": "SST",
+    "kind": "page"
+  },
+  {
+    "route": "visitantes-ingreso",
+    "title": "Ingreso publico",
+    "role": "visitantes",
+    "roleLabel": "Visitantes",
+    "kind": "page"
+  },
+  {
+    "route": "visitantes-ingreso-sst",
+    "title": "Declaracion SST",
+    "role": "visitantes",
+    "roleLabel": "Visitantes",
+    "kind": "page"
+  },
+  {
+    "route": "visitantes-salida",
+    "title": "Salida publica",
+    "role": "visitantes",
+    "roleLabel": "Visitantes",
+    "kind": "page"
+  },
+  {
+    "route": "visitantes-ingreso-tablet",
+    "title": "Ingreso en tablet",
+    "role": "visitantes",
+    "roleLabel": "Visitantes",
+    "kind": "page"
+  },
+  {
+    "route": "visitantes-ingreso-sst-tablet",
+    "title": "Declaracion SST en tablet",
+    "role": "visitantes",
+    "roleLabel": "Visitantes",
+    "kind": "page"
+  },
+  {
+    "route": "visitantes-salida-tablet",
+    "title": "Salida en tablet",
+    "role": "visitantes",
+    "roleLabel": "Visitantes",
+    "kind": "page"
+  },
+  {
+    "route": "contratacion-vinculacion",
+    "title": "Vinculacion",
+    "role": "contratacion",
+    "roleLabel": "Contratacion",
+    "kind": "stub"
+  },
+  {
+    "route": "gerente-registrar-novedad",
+    "title": "Registrar novedad de gerencia",
+    "role": "gerencia",
+    "roleLabel": "Gerencia",
+    "kind": "stub"
+  }
+]

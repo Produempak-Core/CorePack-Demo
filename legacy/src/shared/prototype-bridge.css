@@ -1,0 +1,139 @@
+.cp-bridge-skip {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  z-index: 10000;
+  background: #163f7a;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+}
+
+.cp-bridge-skip:focus {
+  left: 8px;
+}
+
+.cp-bridge-launch {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 9998;
+  min-height: 44px;
+  min-width: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: #163f7a;
+  color: #fff;
+  font: 600 14px/1 Inter, Segoe UI, sans-serif;
+  padding: 0 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.24);
+  cursor: pointer;
+}
+
+.cp-bridge-launch:focus-visible,
+.cp-bridge-panel button:focus-visible,
+.cp-bridge-panel a:focus-visible,
+.cp-bridge-panel input:focus-visible {
+  outline: 2px solid #f15b36;
+  outline-offset: 2px;
+}
+
+.cp-bridge-panel {
+  position: fixed;
+  left: 16px;
+  bottom: 72px;
+  z-index: 9999;
+  width: min(380px, calc(100vw - 24px));
+  max-height: min(72vh, 640px);
+  display: none;
+  flex-direction: column;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.2);
+  overflow: hidden;
+  font-family: Inter, Segoe UI, sans-serif;
+}
+
+.cp-bridge-panel.is-open {
+  display: flex;
+}
+
+.cp-bridge-head {
+  padding: 16px;
+  background: #163f7a;
+  color: #fff;
+}
+
+.cp-bridge-head p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.86;
+}
+
+.cp-bridge-body {
+  padding: 12px 16px 16px;
+  overflow: auto;
+}
+
+.cp-bridge-body input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 0 14px;
+  margin-bottom: 12px;
+}
+
+.cp-bridge-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.cp-bridge-links a,
+.cp-bridge-list a {
+  color: #163f7a;
+  text-decoration: none;
+}
+
+.cp-bridge-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cp-bridge-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cp-bridge-list li + li {
+  border-top: 1px solid #e2e8f0;
+}
+
+.cp-bridge-list a {
+  display: block;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.cp-bridge-list a[aria-current="page"] {
+  font-weight: 700;
+  color: #ad2b07;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-bridge-launch,
+  .cp-bridge-panel {
+    transition: none;
+  }
+}
